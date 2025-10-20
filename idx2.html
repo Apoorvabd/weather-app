@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Weather App</title>
+  <style>
+    /* === Reset === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* === Background === */
+    body {
+      height: 100vh;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      overflow: hidden;
+    }
+
+    /* === About Box === */
+    .about-box {
+      width: 60%;
+      max-width: 600px;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 40px;
+      backdrop-filter: blur(15px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+      transform: scale(1);
+      transition: 0.3s;
+    }
+
+    
+
+    /* === Text === */
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #ffd166;
+      text-shadow: 0 0 8px rgba(255,255,255,0.5);
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #f5f5f5;
+      margin-bottom: 20px;
+    }
+
+    .highlight {
+      color: #ffd166;
+      font-weight: bold;
+    }
+
+    /* === Footer === */
+    .footer {
+      font-size: 0.95rem;
+      margin-top: 30px;
+      color: #eee;
+    }
+
+    .footer a {
+      color: #ffd166;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* === Animation === */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* === Responsive === */
+    @media (max-width: 600px) {
+      .about-box {
+        width: 90%;
+        padding: 25px;
+      }
+
+      h1 {
+        font-size: 1.9rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="about-box">
+    <h1>About Weather App</h1>
+    <p>
+      The <span class="highlight">Weather App</span> is a simple, real-time weather tracker that helps you stay updated with accurate data from across the world. 
+      It displays key information like <span class="highlight">temperature, humidity, wind speed, air quality,</span> and more — all in one clean dashboard.
+    </p>
+    <p>
+      Our aim is to make weather updates <span class="highlight">fast, reliable, and visually appealing</span>. 
+      Built using HTML, CSS, and JavaScript, this app fetches live weather data from trusted APIs and presents it in a modern, responsive design.
+    </p>
+    <p>
+      Whether you're planning your day, checking travel destinations, or just exploring the skies — the Weather App keeps you <span class="highlight">informed and ready</span>.
+    </p>
+
+    <div class="footer">
+      🌤️ Weather App © 2025 | <a href="index.html">Back to Home</a>
+    </div>
+  </div>
+</body>
+</html>

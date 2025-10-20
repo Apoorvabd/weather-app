@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main">
+    <!-- nav bar -->
+    <div class="nav">
+      <a id="home" >Home</a>
+      <select id="op" >
+        <option value="Cape Town">Cape Town</option>
+        <option value="Delhi">Delhi</option>
+        <option value="London">London</option>
+        <option value="New York">New York</option>
+        <option value="Islamabad">Islamabad</option>
+        <option value="Colombo">Colombo</option>
+        <option value="Washinton">Washinton</option>
+        <option value="Dubai">Dubai</option>
+        <option value="Durban">Durban</option>
+        <option value="Mosco">Mosco</option>
+        <option value="Otava">Otava</option>
+        <option value="Paris">Paris</option>
+        <option value="Rome">Rome</option>
+
+
+
+      </select>
+      <a id="about" href="idx2.html">About</a>
+    </div>
+    <!-- mainsection -->
+     <div class="container">
+       <div class="threediv">
+        <div class="row1">
+          <div class="d" id="d1">
+          <h3>Weather condition</h3>
+          <h2 id="wc">mist</h2>
+          <h6 style="margin: 0;" id="airq">Air Quality: </h6>
+          <h6 style="margin: 0;" id="cloud">Cloud : </h6>
+        </div>
+        <div class="d" id="d2">
+          <h2>Temprature</h2>
+          <h1 id="temp">38'C</h1>
+          <h6 style="margin: 0;" id="mint">Min temp :: </h6>
+          <h6 style="margin: 0;" id="maxt">Max temp : </h6>
+        </div>
+        <div class="d" id="d3">
+          <h2>Humidity</h2>
+          <h1 id="hum">100</h1>
+          <h6 style="margin: 0;" id="dpc">dewpoint_c : </h6>
+          <h6 style="margin: 0;" id="dpf">dewpoint_f : </h6>
+        </div>
+        </div>
+        <div class="row2">
+          <div class="d" id="d4">
+          <h2>Wind speed</h2>
+          <h1 id="ws">19kph</h1>
+
+          <h6 style="margin: 0;" id="wd">wind_dir : </h6>
+          <h6 style="margin: 0;" id="wdig">wind_degree : </h6>
+          
+        </div>
+        <div class="d" id="d5">
+          <h2>precipitation</h2>
+          <h1 id="rain">0mm</h1>
+          <h6 style="margin: 0;" id="pin">precip_in : </h6>
+          <h6 style="margin: 0;" id="pmm">precip_mm : </h6>
+        </div>
+        </div>
+       
+     </div>
+
+  </div>
+
+</body>
+<script src="script.js"></script>
+</html>
